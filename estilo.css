@@ -1,0 +1,108 @@
+#sobremim{
+    color:rgb(162, 212, 147);
+    font-family: 'pixelify sans';
+    padding: 20px;
+    font-size: 27px;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+.foto{
+    display: flex;
+    height: 300px;
+}
+
+#nome{
+    font-size: 100px;
+    font-family:'pixelify sans';
+    padding: 20px;
+    color: rgb(162, 212, 147);
+}
+
+body{
+    background-color: rgb(23, 29, 32);
+}
+
+#Experiências{
+    color:rgb(162, 212, 147) ;
+    font-family:'pixelify sans' ;
+    font-size:27px;
+    padding: 20px;
+}
+
+#redessociais{
+    display: flex;
+    height: 60px;
+    font-family:'pixelify sans';
+    font-size: 27px;
+    padding: 10px;
+    color: rgb(162, 212, 147);
+}
+
+.iconinsta{
+    height:80px;
+    transition: 1,0s ease;
+    float: left;
+}
+
+.iconinsta:hover{
+    transform: scale(1.1);
+}
+
+.contatos{
+    color:rgb(162, 212, 147) ;
+    font-family:'pixelify sans' ;
+    font-size: 50px;
+    padding: 20px;
+}
+
+.icontiktok{
+    height: 80px;
+    transition: 1,0s ease;
+    float: left;
+}
+
+.icontiktok:hover{
+    transform: scale(1.1);
+}
+
+.iconyt{
+    height: 80px;
+    transition: 1,0s ease;
+    float: left;
+}
+
+.iconyt:hover{
+    transform: scale(1.1);
+}
+
+#formacao{
+     color:rgb(162, 212, 147) ;
+    font-family:'pixelify sans' ;
+    font-size:27px;
+    padding: 20px;
+}
+
+.icongmail{
+    height: 80px;
+    transition: 1,0s ease;
+    float: left;
+}
+
+.iconzap{
+    height: 80px;
+    transition: 1,0s ease;
+    float: left;
+}
+
+#rodape{
+     color:rgb(23, 29, 32) ;
+    font-family:'pixelify sans' ;
+    font-size:15px;
+    padding: 0px;
+    text-align: center;
+    background: rgb(162, 212, 147);
+    font-weight: bold;
+}
